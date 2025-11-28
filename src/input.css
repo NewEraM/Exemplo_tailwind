@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mint-500: oklch(0.6 0.2787 0.93);
+}
+   @import 'tailwindcss/base';
+    @import 'tailwindcss/components';
+    @import 'tailwindcss/utilities';

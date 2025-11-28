@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loja Pet - Amor & Patas</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.4/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md p-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">Amor & Patas</h1>
+        <nav class="hidden md:flex gap-6 text-lg">
+            <a href="#hero" class="hover:text-blue-600">Início</a>
+            <a href="#produtos" class="hover:text-blue-600">Produtos</a>
+            <a href="#depoimentos" class="hover:text-blue-600">Depoimentos</a>
+            <a href="#contato" class="hover:text-blue-600">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="flex flex-col md:flex-row items-center justify-between p-8 md:p-16 bg-blue-100">
+        <div class="md:w-1/2">
+            <h2 class="text-4xl font-bold mb-4">Tudo para seu melhor amigo!</h2>
+            <p class="text-lg mb-6">A loja perfeita para cuidar, mimar e encher seu pet de alegria.</p>
+            <a href="#produtos" class="bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700">Ver Produtos</a>
+        </div>
+        <img src="https://place-puppy.com/400x300" alt="Pet feliz" class="md:w-1/2 mt-8 md:mt-0 rounded-lg shadow-md">
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="p-8 md:p-16">
+        <h3 class="text-3xl font-bold text-center mb-10">Produtos em Destaque</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white p-5 shadow rounded-lg">
+                <img src="https://placekitten.com/250/200" alt="Caminha" class="rounded mb-4">
+                <h4 class="text-xl font-semibold mb-2">Caminha Conforto+</h4>
+                <p class="text-gray-600 mb-2">Ideal para cães e gatos, material macio e resistente.</p>
+                <p class="text-blue-600 font-bold text-lg">R$ 129,90</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-5 shadow rounded-lg">
+                <img src="https://place-puppy.com/250x200" alt="Brinquedo" class="rounded mb-4">
+                <h4 class="text-xl font-semibold mb-2">Brinquedo Mordedor</h4>
+                <p class="text-gray-600 mb-2">Perfeito para manter seu pet ativo e feliz.</p>
+                <p class="text-blue-600 font-bold text-lg">R$ 49,90</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-5 shadow rounded-lg">
+                <img src="https://placekitten.com/251/200" alt="Coleira" class="rounded mb-4">
+                <h4 class="text-xl font-semibold mb-2">Coleira Lux Pet</h4>
+                <p class="text-gray-600 mb-2">Design elegante com ajuste confortável.</p>
+                <p class="text-blue-600 font-bold text-lg">R$ 79,90</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white p-5 shadow rounded-lg">
+                <img src="https://place-puppy.com/251x200" alt="Areia higiênica" class="rounded mb-4">
+                <h4 class="text-xl font-semibold mb-2">Areia BioCat+</h4>
+                <p class="text-gray-600 mb-2">Máxima absorção e zero odor.</p>
+                <p class="text-blue-600 font-bold text-lg">R$ 39,90</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="bg-gray-100 p-8 md:p-16">
+        <h3 class="text-3xl font-bold text-center mb-10">O que nossos clientes dizem</h3>
+
+        <div class="flex flex-col md:flex-row gap-8 justify-center">
+            <blockquote class="bg-white shadow p-6 rounded-lg max-w-sm">
+                "A melhor loja para pets que já conheci! Atendimento impecável." — <strong>Ana</strong>
+            </blockquote>
+
+            <blockquote class="bg-white shadow p-6 rounded-lg max-w-sm">
+                "Produtos de qualidade, meu gato amou a caminha nova!" — <strong>Bruno</strong>
+            </blockquote>
+
+            <blockquote class="bg-white shadow p-6 rounded-lg max-w-sm">
+                "Entrega rápida e preços ótimos. Recomendo demais!" — <strong>Carla</strong>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="p-8 md:p-16">
+        <h3 class="text-3xl font-bold text-center mb-10">Entre em Contato</h3>
+
+        <div class="max-w-2xl mx-auto bg-white p-8 shadow rounded-lg">
+            <p class="mb-4"><strong>Email:</strong> contato@amorepatas.com</p>
+            <p class="mb-6"><strong>Telefone:</strong> (11) 99999-9999</p>
+
+            <form class="flex flex-col gap-4">
+                <input type="text" placeholder="Seu nome" class="border p-3 rounded">
+                <input type="email" placeholder="Seu email" class="border p-3 rounded">
+                <textarea placeholder="Sua mensagem" class="border p-3 rounded h-32"></textarea>
+                <button class="bg-blue-600 text-white py-3 rounded hover:bg-blue-700">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="text-center p-6 text-gray-600">
+        © 2025 Amor & Patas - Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
